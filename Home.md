@@ -6,5 +6,7 @@ $ newgrp docker
 ```
 
 ## Ansible Integration Tests
+```
 docker_killall
 TARGET=fedora23 MAKE_TARGET=non_destructive TEST_FLAGS='-vvvv -t test_git' test/utils/run_tests.sh
+```
